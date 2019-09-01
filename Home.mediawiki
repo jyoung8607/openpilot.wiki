@@ -1,3 +1,0 @@
-Volkswagen openpilot wiki!
-
-[MQB CAN Messages]
