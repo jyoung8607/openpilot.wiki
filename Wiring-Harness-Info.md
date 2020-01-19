@@ -62,11 +62,15 @@ White Panda is Comma's first-gen Panda hardware. It's the cheapest, and it has b
 
 White Panda is still sold from Comma's shop, but isn't recommended for new installations. It lacks high-precision GPS hardware, and Comma have announced plans to require high-precision GPS in the next major version of openpilot. It also lacks the relay hardware needed to meet true automotive-grade safety requirements.
 
+White Panda can really only be integrated at the gateway. It's too large to hide under the camera cover.
+
 ## Grey Panda<a name="GreyPanda"></a>
 
 Grey Panda is Comma's second-gen Panda hardware. It lacks built-in WiFi (but that was never used for driving) but it has a high-precision GPS receiver, much better than what's built into the DevKit/phone. High-precision GPS will be required for upcoming versions of openpilot.
 
 Grey Panda is still sold from Comma's shop, but isn't recommended for new installations. The external GPS antenna setup is somewhat cumbersome, and it lacks the relay hardware needed to meet true automotive-grade safety requirements.
+
+Grey Panda can really only be integrated at the gateway. It's too large to hide under the camera cover.
 
 ## Black Panda<a name="BlackPanda"></a>
 
@@ -75,6 +79,8 @@ Black Panda is Comma's third-gen Panda hardware. It lacks built-in WiFi (but tha
 Black Panda is recommended for anyone who plans to use an EON DevKit that needs an external Panda. However, the EON itself is not current generation hardware, and it's not recommended to purchase new EONs now that Comma Two is available.
 
 The Comma Two DevKit is recommended for all new installations. Comma Two users don't need to purchase a separate Black Panda; it has the hardware equivalent of a Black Panda and high-precision GPS receiver/antenna built directly into the DevKit. You'll still need the Car Harness part.
+
+Black Panda and Comma Two can be integrated at the camera today, and can be integrated at the gateway in the future.
 
 # Where Do I Plug This Thing Into My Car?<a name="Integrations"></a>
 
@@ -116,11 +122,11 @@ This is the only way to integrate if you don't have a Driver Assistance camera. 
 
 # What Should I Do?<a name="Options"></a>
 
-Answers current as of mid-January 2020 when Comma has not yet introduced an official Volkswagen harness in their store. When that happens, the decision tree here will get dramatically simpler.
+Answers current as of mid-January 2020 when Comma has not yet introduced an official Volkswagen harness in their store. When that joyous day comes to pass, the decision tree here will get dramatically simpler.
 
 - If you have Lane Assist and you want to buy the most future-proof gear as a turn key solution:
   - Integrate at the camera for now
-  - Future longitudinal control can be added later by trading out just the wiring harness
+  - In the future, longitudinal control might be added later by trading out just the wiring harness
   - If you have patience:
     - Check back in a few weeks to see if Comma have introduced their official R242 harness yet
     - When it becomes available, buy that with a Comma Two
@@ -134,10 +140,10 @@ Answers current as of mid-January 2020 when Comma has not yet introduced an offi
   - If you are very impatient:
     - See "looking to save a little money" below
 - If you're looking to save a little money and willing to start with hardware that may be obsolete in 1-2 years:
-  - Integrate at the gateway
-  - Consider starting with an EON, which offers many (but not all) the features of the Comma Two
+  - Start with an EON, which offers many (but not all) the features of the Comma Two
   - Start with a White or Grey Panda
-  - Check in Discord #for-sale for used gear, because a lot of owners have upgraded over time
+  - Integrate at the gateway
+  - Consider checking in Discord #for-sale for used gear, because a lot of owners have upgraded over time
 - If you are a technically skilled masochist with little money but plenty of time:
   - Build a FrEON
   - Get a White Panda
