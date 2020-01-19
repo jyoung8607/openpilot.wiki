@@ -1,4 +1,4 @@
-# Everything You Ever Wanted to Know about Volkswagen Family Harnesses for Comma AI openpilot, but Were Afraid to Ask
+# Everything You Ever Wanted to Know About Volkswagen Family Harnesses For Comma AI openpilot, But Were Afraid to Ask
 
 - [OMG This Page Is Long, Just Tell Me What To Buy](#TLDR)
 - [What's a DevKit?](#DevKit)
@@ -10,23 +10,25 @@
   - [Grey Panda](#GreyPanda)
   - [Black Panda](#BlackPanda)
 - [Where Do I Plug This Thing Into My Car?](#Integrations)
-  - [Camera Integration (R242)](#R242)
+  - [Driver Assistance Camera Integration (R242)](#R242)
   - [Gateway Integration (J533)](#J533)
 - [What Should I Do?](#Options)
 
 ***
 
-# OMG This Page Is Way Too Long, Just Tell Me What To Buy<a name="TLDR"></a>
+# OMG This Page Is Long, Just Tell Me What To Buy<a name="TLDR"></a>
 
-**As of mid-January 2020:** If you're buying new, you really want the new Comma Two hardware. If your car has factory Lane Assist, go to [Comma's Shop](https://shop.comma.ai/) and buy the following:
+**As of mid-January 2020:** If your car has factory Lane Assist, go to [Comma's Shop](https://shop.comma.ai/) and buy the following:
 
 1. Comma Two DevKit
 2. Add the Car Harness option
 3. In the vehicle choice drop-down, choose "Development Harness"
 
-And assemble the Development Harness yourself using the instructions in [Comma's Wiki for Volkswagen](https://community.comma.ai/wiki/index.php/Volkswagen#Integration_at_R242_Camera). If you're afraid of assembling it yourself, buy one from jyoung8607 on Discord (you'll still need to buy the Development Harness to get the other components). Or, check back in a few weeks to see if Comma has made one available through their official shop yet.
+And assemble the Development Harness yourself using the instructions in [Comma's Wiki for Volkswagen](https://community.comma.ai/wiki/index.php/Volkswagen#Integration_at_R242_Camera).
 
-If your car doesn't have Lane Assist, or you intend to buy or build using older versions of the hardware, you'll need to keep reading.
+If you're afraid of assembling it yourself, buy one from jyoung8607 on Discord (you'll still need to buy the Development Harness to get the other components). Or, check back in a few weeks to see if Comma has made one available through their official shop yet.
+
+If your car doesn't have Lane Assist, or you intend to buy or build using older versions of the hardware, unfortunately you'll need to keep reading.
 
 # What's a DevKit?<a name="DevKit"></a>
 
@@ -46,7 +48,7 @@ Comma Two is recommended for new installations. Unofficially, Comma have signale
 
 # FrEON<a name="FrEON"></a>
 
-FrEON is Discord community slang for a Free / open source EON. It's possible, but not particularly easy or convenient, to build the hardware equivalent of an EON yourself, starting from the _exact_ same smartphone Comma used, and building your own mounting and cooling solution.
+FrEON is Discord community slang for a Free / open source EON. It's possible (but not particularly easy or convenient) to build the hardware equivalent of an EON yourself, starting from the _exact same_ smartphone Comma uses, and building your own mounting and cooling solution. It _will not work_ on any random smartphone. Active cooling is _not optional_.
 
 FrEONs are not recommended for new installations for the same reason EONs aren't: they are both superseded by Comma Two.
 
@@ -76,6 +78,66 @@ The Comma Two DevKit is recommended for all new installations. Comma Two users d
 
 # Where Do I Plug This Thing Into My Car?<a name="Integrations"></a>
 
-## Camera Integration (R242)<a name="R242"></a>
+## Driver Assistance Camera Integration (R242)<a name="R242"></a>
+
+Plugs in at the top center of the windshield, at the Driver Assistance camera that provides factory Lane Assist, High Beam Assist, and Traffic Sign Recognition duties (depending on market). Works just like every other camera integration on Hondas and Toyotas and the like.
+
+- Officially supported by Comma
+- Allows lateral control of the car by OP
+- Longitudinal control always requires factory ACC, will never allow OP longitudinal control
+- Requires Black Panda or Comma Two
+
+If your car doesn't have a camera from the factory, you cannot integrate this way. The vehicle side of the wiring harness won't be there at all. Integrate at J533 instead.
+
+**Volkswagen "Car Harness" for Black Panda or Comma Two:**
+
+![](http://ccxtips.net/~jyoung/vwvortex/r242-harness.jpg)
 
 ## Gateway Integration (J533)<a name="J533"></a>
+
+Plugs in inside the dash, just above the steering column in the driver's footwell. Not very difficult, but does require a Torx screwdriver.
+
+- Not officially supported by Comma at this time; you have to run the VW community fork
+- Allows lateral control of the car by OP
+- Longitudinal control currently requires factory ACC, in the future we plan to support OP longitudinal control
+- Allows use of White or Grey Panda, and in the future will allow use of Black Panda and Comma Two
+
+This is the only way to integrate if you don't have a Driver Assistance camera. It's also the only way we can support OP longitudinal control features in the future.
+
+**J533 Integration Harness (White Panda/Grey Panda Only)**
+
+![](http://ccxtips.net/~jyoung/vwvortex/j533-harness.jpg)
+
+**Where To Find The J533 Gateway**
+
+![](http://ccxtips.net/~jyoung/vwvortex/j533-location.png)
+
+![](http://ccxtips.net/~jyoung/vwvortex/j533-harness-install-location.jpg)
+
+# What Should I Do?<a name="Options"></a>
+
+Answers current as of mid-January 2020 when Comma has not yet introduced an official Volkswagen harness in their store. When that happens, the decision tree here will get dramatically simpler.
+
+- If you have Lane Assist and you want to buy the most future-proof gear as a turn key solution:
+  - Integrate at the camera for now
+  - Future longitudinal control can be added later by trading out just the wiring harness
+  - If you have patience:
+    - Check back in a few weeks to see if Comma have introduced their official R242 harness yet
+    - When it becomes available, buy that with a Comma Two
+  - If you are very impatient:
+    - Buy a Comma Two
+    - Add the Car Harness option with the Development Harness, contact jyoung8607 to buy a VW adapter
+- If you don't have Lane Assist:
+  - You have to integrate at the gateway
+  - If you have patience:
+    - Check back in a few weeks to see if the community built J533 Black Panda / Comma Two harnesses are available
+  - If you are very impatient:
+    - See "looking to save a little money" below
+- If you're looking to save a little money and willing to start with older hardware:
+  - Consider starting with an EON, which offers many (but not all) the features of the Comma Two
+  - Start with a White or Grey Panda
+  - Check in Discord #for-sale for used gear, because a lot of owners have upgraded over time
+- If you are a technically skilled masochist with little money but plenty of time:
+  - Build a FrEON
+  - Get a White Panda
+  - Integrate at J533
