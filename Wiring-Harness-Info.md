@@ -128,12 +128,13 @@ Answers current as of mid-January 2020 when Comma has not yet introduced an offi
     - Buy a Comma Two
     - Add the Car Harness option with the Development Harness, contact jyoung8607 to buy a VW adapter
 - If you don't have Lane Assist:
-  - You have to integrate at the gateway
+  - Integrate at the gateway (you have no choice)
   - If you have patience:
     - Check back in a few weeks to see if the community built J533 Black Panda / Comma Two harnesses are available
   - If you are very impatient:
     - See "looking to save a little money" below
-- If you're looking to save a little money and willing to start with older hardware:
+- If you're looking to save a little money and willing to start with hardware that may be obsolete in 1-2 years:
+  - Integrate at the gateway
   - Consider starting with an EON, which offers many (but not all) the features of the Comma Two
   - Start with a White or Grey Panda
   - Check in Discord #for-sale for used gear, because a lot of owners have upgraded over time
