@@ -122,7 +122,7 @@ This is the only way to integrate if you don't have a Driver Assistance camera. 
 
 # What Should I Do?<a name="Options"></a>
 
-Answers current as of mid-January 2020 when Comma has not yet introduced an official Volkswagen harness in their store. When that joyous day comes to pass, the decision tree here will get dramatically simpler.
+Answers current as of mid-January 2020 when Comma has not yet introduced an official Volkswagen R242 harness in their store. If and when that joyous day comes to pass, the decision tree here will get dramatically simpler. At this time, we expect J533 harnesses will always be community or self made.
 
 - If you have Lane Assist and you want to buy the most future-proof gear as a turn key solution:
   - Integrate at the camera for now
