@@ -1,6 +1,6 @@
 # What’s Next for the Community Volkswagen Port
 
-It’s been a long, crazy ride since January of 2019, when Bugsy helped me get to “first torque” on my 2018 Golf R. I’m both a tech/networking nerd and a Volkswagen nerd, and the opportunity to work with leading-edge tech, right at the intersection of my two passions, has been a fantastic experience.
+It’s been a long, crazy ride since January of 2019, when Bugsy helped me get to “first torque” on my 2018 Golf R. I’m both a general Interweb plumber and a Volkswagen nerd, and the opportunity to work with leading-edge tech, right at the intersection of my two passions, has been a fantastic experience.
 
 I now have the privilege of working with the Comma team more directly. They’re an insanely smart group of people and I’m still drinking from a firehose trying to keep up. Volkswagen support isn’t my primary focus, but you could say it’s my “20% project”. As for the rest… there’s epic stuff coming!
 
