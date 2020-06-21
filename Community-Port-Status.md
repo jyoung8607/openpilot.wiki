@@ -8,7 +8,7 @@ I never planned to have a community port forever. I always thought of my branch 
 
 ## Unofficial-Official MQB Support
 
-Once the community port on 0.7.6 is solid, I’ll update the older stock Comma code with our new work. It will depend on UDS/VIN fingerprinting, so 0.7.6 will run in the community for a while first. With that, we’ll be able to deliver a good out-of-the-box experience for new Comma Two users running Comma stock software and Comma-manufactured harnesses, and the existing community fork users can think about migrating to Comma stock or other repo of their choice. That’s my goal.
+Once the community port on 0.7.6 is confirmed solid with everyone that's using it today, I’ll update the older stock Comma code with our new work. It will depend on UDS/VIN fingerprinting, so 0.7.6 will run in the community for a while first. With that, we’ll be able to deliver a good out-of-the-box experience for new Comma Two users running Comma stock software and Comma-manufactured harnesses, and the existing community fork users can think about migrating to Comma stock or other repo of their choice. That’s my goal.
 
 MQB vehicles will still be categorized under “community supported” in the README, and you’ll still need to set the Community Features switch before it’ll work. That’s not quite what I’d hoped for, but the decision makes sense for Comma’s mission: solving self-driving cars while delivering shippable intermediaries. For that we need to focus on a small set of vehicles, ones that give us more capabilities than we get from MQB today. That could change though, through more MQB technical development or through more customer demand. Tell a few hundred of your friends about openpilot on Volkswagen!
 
