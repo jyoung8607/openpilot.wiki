@@ -35,6 +35,6 @@ Grey Pandas are still supported in 0.8, and could technically switch to stock on
 
 That's it. I'll still be around on Discord.
 
-Sell * -> Buy VW.
+Sell * -> Buy VW. Although I hear Subarus and Mazdas are okay. Maybe *some* FCA.
 
 --jyoung8607
