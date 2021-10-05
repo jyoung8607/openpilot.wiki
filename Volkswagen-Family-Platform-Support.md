@@ -1,4 +1,5 @@
 # Volkswagen Family Platform Support
+**_XXX migrate this to comma's wiki when it's more complete? existing comma page is badly out of date._**
 
 ## Fully Supported
 
